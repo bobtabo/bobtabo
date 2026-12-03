@@ -246,6 +246,8 @@
   &nbsp;
   <img src="https://cdn.simpleicons.org/diagramsdotnet" width="48" height="48" alt="draw.io" title="draw.io" />
   &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger" title="Swagger" />
+  &nbsp;
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Microsoft_Office_logo_%282013%E2%80%932019%29.svg" width="41" height="48" alt="Microsoft Office" title="Microsoft Office" />
 </p>
 
@@ -272,6 +274,65 @@
   &nbsp;
   <img src="image/tldv.jpg" width="48" height="48" alt="tl;dv" title="tl;dv" />
 </p>
+
+---
+
+### 🧪 Personal / Exploring
+*※ 個人開発・検証で利用しているツール（上記の実務スタックと重複するものは省略）。実務への導入検討を含みます。*
+
+<!-- ローカル検証 / ホスティング -->
+**ローカル検証 / ホスティング**
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/ngrok" width="48" height="48" alt="ngrok" title="ngrok" />
+  &nbsp;
+  <img src="image/localstack.jpg" width="48" height="48" alt="LocalStack" title="LocalStack" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="48" height="48" alt="Vercel" title="Vercel (Docs Hosting)" />
+</p>
+
+<!-- AI -->
+**AI**
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/claude" width="48" height="48" alt="Claude Code" title="Claude Code" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/cursor" width="48" height="48" alt="Cursor" title="Cursor" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/githubcopilot" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
+  &nbsp;
+  <img src="image/devin.png" width="42" height="48" alt="Devin" title="Devin" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/coderabbit" width="48" height="48" alt="CodeRabbit" title="CodeRabbit" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/notebooklm" width="48" height="48" alt="NotebookLM" title="NotebookLM" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol" width="48" height="48" alt="Notion MCP" title="Notion MCP" />
+</p>
+
+<!-- ドキュメント / 設計 -->
+**ドキュメント / 設計**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/plantuml.svg" width="48" height="48" alt="PlantUML" title="PlantUML" />
+  &nbsp;
+  <img src="image/dynobird.png" width="52" height="48" alt="Dynobird" title="Dynobird" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="Figma Make" title="Figma Make" />
+</p>
+
+<!-- AI駆動開発による技術検証 -->
+**生成AIによる実装検証**
+
+*※ 生成AIを活用して実装した検証プロジェクトです。*
+
+| 区分 | 構成 | リポジトリ |
+|---|---|---|
+| バックエンド | PHP / Laravel / CakePHP / CodeIgniter / FuelPHP<br/>Go / Gin / Echo / Beego / GORM / ent<br/>Python / FastAPI / Django / Django REST framework / SQLAlchemy<br/>TypeScript / Hono / Drizzle ORM<br/>Rust / Axum / SeaORM<br/>Kotlin / Ktor / Exposed<br/>Ruby / Ruby on Rails / Hanami / ROM<br/>C# / ASP.NET Core / Entity Framework Core<br/>Java (Amazon Corretto) / Spring Boot / jOOQ / Gradle (Kotlin DSL) | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
+| フロントエンド | React / Next.js / Vue.js / Nuxt.js / TypeScript / Tailwind CSS / Vite | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
+| スマホアプリ | Flutter / Dart | [authorization-mobile](https://github.com/bobtabo/authorization-mobile) |
+| ミドルウェア | AWS Lambda (Go) / MySQL / Redis / PostcodeJP API | [authorization](https://github.com/bobtabo/authorization) |
+| テスト | PHPUnit / Go testing / pytest / Vitest / Cargo test / JUnit / RSpec / xUnit / Flutter testing / Playwright | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-mobile](https://github.com/bobtabo/authorization-mobile)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
 
 ---
 
