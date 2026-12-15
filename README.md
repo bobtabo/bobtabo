@@ -118,6 +118,8 @@
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" width="48" height="48" alt="macOS" title="macOS" />
   &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="Android" title="Android" />
+  &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nginx.svg" width="42" height="48" alt="Nginx" title="Nginx" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="48" height="48" alt="Apache" title="Apache" />
@@ -177,6 +179,15 @@
   <img src="https://cdn.simpleicons.org/datadog" width="48" height="48" alt="Datadog" title="Datadog" />
   &nbsp;
   <img src="https://www.vectorlogo.zone/logos/amazon_cloudwatch/amazon_cloudwatch-icon.svg" width="48" height="48" alt="CloudWatch" title="CloudWatch" />
+</p>
+
+<!-- テスト -->
+**テスト**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="48" height="48" alt="JUnit" title="JUnit" />
+  &nbsp;
+  <img src="https://placehold.co/48x48/475569/FFFFFF.svg?text=PHPUnit" width="48" height="48" alt="PHPUnit" title="PHPUnit" /><!-- TODO: 正式ロゴURLに差し替え -->
 </p>
 
 <!-- CI / CD -->
@@ -280,6 +291,103 @@
 ### 🧪 Personal / Exploring
 *※ 個人開発・検証で利用しているツール（上記の実務スタックと重複するものは省略）。実務への導入検討を含みます。*
 
+*※ 以下の言語 / FW / フロント / テストは、生成AIを活用した実装検証（下記リポジトリ）で利用したものです。*
+
+<!-- 言語 -->
+**言語**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="48" height="48" alt="Rust" title="Rust" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="48" height="48" alt="Kotlin" title="Kotlin" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="48" height="48" alt="Dart" title="Dart" />
+</p>
+
+<!-- FW -->
+**FW**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" width="48" height="48" alt="CodeIgniter" title="CodeIgniter" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/gin" width="48" height="48" alt="Gin" title="Gin" />
+  &nbsp;
+  <img src="https://placehold.co/48x48/475569/FFFFFF.svg?text=Echo" width="48" height="48" alt="Echo" title="Echo" /><!-- TODO: 正式ロゴURLに差し替え -->
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/3884041?s=96" width="48" height="48" alt="Beego" title="Beego" />
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/15127678?s=96" width="48" height="48" alt="GORM" title="GORM" />
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/66847655?s=96" width="48" height="48" alt="ent" title="ent" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="48" height="48" alt="Django" title="Django" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/djangorest/djangorest-original.svg" width="48" height="48" alt="Django REST framework" title="Django REST framework" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="48" height="48" alt="SQLAlchemy" title="SQLAlchemy" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/hono" width="48" height="48" alt="Hono" title="Hono" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/drizzle" width="48" height="48" alt="Drizzle ORM" title="Drizzle ORM" />
+  &nbsp;
+  <img src="https://placehold.co/48x48/475569/FFFFFF.svg?text=Axum" width="48" height="48" alt="Axum" title="Axum" /><!-- TODO: 正式ロゴURLに差し替え -->
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/73226408?s=96" width="48" height="48" alt="SeaORM" title="SeaORM" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ktor/ktor-original.svg" width="48" height="48" alt="Ktor" title="Ktor" />
+  &nbsp;
+  <img src="https://placehold.co/48x48/475569/FFFFFF.svg?text=Exposed" width="48" height="48" alt="Exposed" title="Exposed" /><!-- TODO: 正式ロゴURLに差し替え -->
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/3210273?s=96" width="48" height="48" alt="Hanami" title="Hanami" />
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/4589832?s=96" width="48" height="48" alt="ROM" title="ROM (Ruby Object Mapper)" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt="ASP.NET Core" title="ASP.NET Core" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/entityframeworkcore/entityframeworkcore-original.svg" width="48" height="48" alt="Entity Framework Core" title="Entity Framework Core" />
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/1666512?s=96" width="48" height="48" alt="jOOQ" title="jOOQ" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" width="48" height="48" alt="Gradle" title="Gradle (Kotlin DSL)" />
+</p>
+
+<!-- フロント / スマホアプリ -->
+**フロント / スマホアプリ**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" width="48" height="48" alt="Nuxt.js" title="Nuxt.js" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="48" height="48" alt="Vite" title="Vite" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="48" height="48" alt="Flutter" title="Flutter" />
+</p>
+
+<!-- テスト -->
+**テスト**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="48" height="48" alt="pytest" title="pytest" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" width="48" height="48" alt="Vitest" title="Vitest" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rspec/rspec-original.svg" width="48" height="48" alt="RSpec" title="RSpec" />
+  &nbsp;
+  <img src="https://avatars.githubusercontent.com/u/2092016?s=96" width="48" height="48" alt="xUnit" title="xUnit" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" title="Playwright" />
+</p>
+
+<!-- OS -->
+**OS**
+
+<p align="left">
+  <img src="https://placehold.co/48x48/475569/FFFFFF.svg?text=iOS" width="48" height="48" alt="iOS" title="iOS" /><!-- TODO: 正式ロゴURLに差し替え -->
+</p>
+
 <!-- ローカル検証 / ホスティング -->
 **ローカル検証 / ホスティング**
 
@@ -330,7 +438,7 @@
 |---|---|---|
 | バックエンド | PHP / Laravel / CakePHP / CodeIgniter / FuelPHP<br/>Go / Gin / Echo / Beego / GORM / ent<br/>Python / FastAPI / Django / Django REST framework / SQLAlchemy<br/>TypeScript / Hono / Drizzle ORM<br/>Rust / Axum / SeaORM<br/>Kotlin / Ktor / Exposed<br/>Ruby / Ruby on Rails / Hanami / ROM<br/>C# / ASP.NET Core / Entity Framework Core<br/>Java (Amazon Corretto) / Spring Boot / jOOQ / Gradle (Kotlin DSL) | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
 | フロントエンド | React / Next.js / Vue.js / Nuxt.js / TypeScript / Tailwind CSS / Vite | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
-| スマホアプリ | Flutter / Dart | [authorization-mobile](https://github.com/bobtabo/authorization-mobile) |
+| スマホアプリ | Flutter / Dart（iOS） | [authorization-mobile](https://github.com/bobtabo/authorization-mobile) |
 | ミドルウェア | AWS Lambda (Go) / MySQL / Redis / PostcodeJP API | [authorization](https://github.com/bobtabo/authorization) |
 | テスト | PHPUnit / Go testing / pytest / Vitest / Cargo test / JUnit / RSpec / xUnit / Flutter testing / Playwright | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-mobile](https://github.com/bobtabo/authorization-mobile)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
 
