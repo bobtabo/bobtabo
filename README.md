@@ -364,6 +364,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="48" height="48" alt="Vite" title="Vite" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="48" height="48" alt="Flutter" title="Flutter" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React Native" title="React Native" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/expo" width="48" height="48" alt="Expo" title="Expo" />
 </p>
 
 <!-- テスト -->
@@ -413,6 +417,8 @@
   &nbsp;
   <img src="https://cdn.simpleicons.org/coderabbit" width="48" height="48" alt="CodeRabbit" title="CodeRabbit" />
   &nbsp;
+  <img src="image/cubic.jpg" width="48" height="48" alt="Cubic" title="Cubic" />
+  &nbsp;
   <img src="https://cdn.simpleicons.org/notebooklm" width="48" height="48" alt="NotebookLM" title="NotebookLM" />
   &nbsp;
   <img src="https://cdn.simpleicons.org/modelcontextprotocol" width="48" height="48" alt="Notion MCP" title="Notion MCP" />
@@ -436,11 +442,11 @@
 
 | 区分 | 構成 | リポジトリ |
 |---|---|---|
-| バックエンド | PHP / Laravel / CakePHP / CodeIgniter / FuelPHP<br/>Go / Gin / Echo / Beego / GORM / ent<br/>Python / FastAPI / Django / Django REST framework / SQLAlchemy<br/>TypeScript / Hono / Drizzle ORM<br/>Rust / Axum / SeaORM<br/>Kotlin / Ktor / Exposed<br/>Ruby / Ruby on Rails / Hanami / ROM<br/>C# / ASP.NET Core / Entity Framework Core<br/>Java (Amazon Corretto) / Spring Boot / jOOQ / Gradle (Kotlin DSL) | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
-| フロントエンド | React / Next.js / Vue.js / Nuxt.js / TypeScript / Tailwind CSS / Vite | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
-| スマホアプリ | Flutter / Dart（iOS） | [authorization-mobile](https://github.com/bobtabo/authorization-mobile) |
-| ミドルウェア | AWS Lambda (Go) / MySQL / Redis / PostcodeJP API | [authorization](https://github.com/bobtabo/authorization) |
-| テスト | PHPUnit / Go testing / pytest / Vitest / Cargo test / JUnit / RSpec / xUnit / Flutter testing / Playwright | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-mobile](https://github.com/bobtabo/authorization-mobile)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase) |
+| バックエンド | PHP / Laravel / CakePHP / CodeIgniter / FuelPHP<br/>Go / Gin / Echo / Beego / GORM / ent<br/>Python / FastAPI / Django / Django REST framework / SQLAlchemy<br/>TypeScript / Hono / Drizzle ORM<br/>Rust / Axum / SeaORM<br/>Kotlin / Ktor / Exposed<br/>Ruby / Ruby on Rails / Hanami / ROM<br/>C# / ASP.NET Core / Entity Framework Core<br/>Java (Amazon Corretto) / Spring Boot / jOOQ / Gradle (Kotlin DSL) | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase)<br/>[cloop](https://github.com/bobtabo/cloop) |
+| フロントエンド | React / Next.js / Vue.js / Nuxt.js / TypeScript / Tailwind CSS / Vite | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase)<br/>[cloop](https://github.com/bobtabo/cloop) |
+| スマホアプリ | Flutter / Dart（iOS）<br/>React Native / Expo / TypeScript | [authorization-mobile](https://github.com/bobtabo/authorization-mobile)<br/>[cloop](https://github.com/bobtabo/cloop) |
+| ミドルウェア | AWS Lambda (Go) / MySQL / Redis / PostcodeJP API / Google Gemini API | [authorization](https://github.com/bobtabo/authorization)<br/>[cloop](https://github.com/bobtabo/cloop) |
+| テスト | PHPUnit / Go testing / pytest / Vitest / Cargo test / JUnit / RSpec / xUnit / Flutter testing / Playwright | [authorization](https://github.com/bobtabo/authorization)<br/>[authorization-mobile](https://github.com/bobtabo/authorization-mobile)<br/>[authorization-showcase](https://github.com/bobtabo/authorization-showcase)<br/>[cloop](https://github.com/bobtabo/cloop) |
 
 ---
 
