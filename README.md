@@ -432,6 +432,10 @@
   &nbsp;
   <img src="image/dynobird.png" width="52" height="48" alt="Dynobird" title="Dynobird" />
   &nbsp;
+  <img src="image/dbdiagram.png" width="48" height="48" alt="dbdiagram.io" title="dbdiagram.io" />
+  &nbsp;
+  <img src="image/dbdocs.png" width="48" height="48" alt="dbdocs.io" title="dbdocs.io" />
+  &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="Figma Make" title="Figma Make" />
 </p>
 
