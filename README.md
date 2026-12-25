@@ -409,6 +409,8 @@
 <p align="left">
   <img src="https://cdn.simpleicons.org/claude" width="48" height="48" alt="Claude Code" title="Claude Code" />
   &nbsp;
+  <img src="image/codex.svg" width="48" height="48" alt="Codex" title="Codex" />
+  &nbsp;
   <img src="https://cdn.simpleicons.org/cursor" width="48" height="48" alt="Cursor" title="Cursor" />
   &nbsp;
   <img src="https://cdn.simpleicons.org/githubcopilot" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
